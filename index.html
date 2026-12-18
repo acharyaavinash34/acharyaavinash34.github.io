@@ -4,6 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Avinash Acharya | Portfolio</title>
+<meta name="description" content="Technical Support Engineer with 5+ years in SaaS and payments support at Coupa and Sesami: incident response, root-cause analysis, APIs and integrations.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://acharyaavinash34.github.io/">
+<meta property="og:title" content="Avinash Acharya | Technical Support Engineer">
+<meta property="og:description" content="5+ years in SaaS and payments support at Coupa and Sesami: incident response, root-cause analysis, APIs and integrations.">
+<meta property="og:image" content="https://acharyaavinash34.github.io/preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="627">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -410,7 +419,7 @@ const draw=()=>{
   const W=svg.clientWidth,H=svg.clientHeight,top=34,bot=H-26,ns='http://www.w3.org/2000/svg';
   const pts=[[0,.12],[.1,.1],[.18,.13],[.24,.11],[.28,.9],[.33,.82],[.4,.86],[.46,.8],[.52,.84],[.58,.2],[.64,.1],[.72,.09],[.8,.08],[.88,.07],[1,.06]];
   const X=f=>f*W,Y=v=>bot-v*(bot-top);
-  const bands=[[.27,.45,'#d9534f','Alert'],[.45,.57,'#e2a33b','Root cause'],[.57,1,'var(--acc)','Fixed and prevented']];
+  const bands=[[.27,.45,'#d9534f','Alert'],[.45,.57,'#e2a33b','Cause'],[.57,1,'var(--acc)','Fixed and prevented']];
   let h=`<defs><linearGradient id="fill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d9534f" stop-opacity=".28"/><stop offset="1" stop-color="#d9534f" stop-opacity="0"/></linearGradient></defs>`;
   h+=bands.map(([a,b,c])=>`<rect x="${X(a)}" y="${top-6}" width="${X(b)-X(a)}" height="${bot-top+6}" fill="${c}" opacity=".08" rx="8"/>`).join('');
   h+=[.25,.5,.75].map(g=>`<line x1="0" x2="${W}" y1="${Y(g)}" y2="${Y(g)}" stroke="var(--line)" stroke-dasharray="3 5"/>`).join('');
